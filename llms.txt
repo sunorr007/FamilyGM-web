@@ -1,0 +1,30 @@
+# FamilyGM
+
+> FamilyGM is a bilingual (Chinese/English) arcade + NES emulator site for Android. It provides a searchable catalog of 8,351 games (6,779 FBNeo arcade + 1,572 NES), each with a cover, year, publisher, genre, player count, ROM download link, and cheat codes where available. The official APK is distributed from this site.
+
+## Main pages
+
+- [Home (Chinese)](https://familygm.fenghongtech.cn/): catalog search, featured games, APK download.
+- [Home (English)](https://familygm.fenghongtech.cn/en/): English mirror.
+- [Arcade library](https://familygm.fenghongtech.cn/arcade/): 6,779 FBNeo arcade games, paginated.
+- [NES library](https://familygm.fenghongtech.cn/nes/): 1,572 NES games, paginated.
+- [Download APK](https://familygm.fenghongtech.cn/download/): official Android 0.5.0 build, install steps, QR code.
+- [Install guide](https://familygm.fenghongtech.cn/install/): APK install and ROM import.
+- [FAQ](https://familygm.fenghongtech.cn/faq/): installation, download route, cheats, updates, copyright.
+- [Legal notice](https://familygm.fenghongtech.cn/disclaimer/): operator, takedown contact, ROM provenance.
+
+## Facts
+
+- Platforms: NES (FCEUmm core) and arcade (FBNeo core).
+- ROM downloads are forwarded through `familygm-dl.fenghongtech.cn`, a Cloudflare Worker used by the app for mainland network reachability. ROM files are not hosted on this site; links point to the public archive.org mirror.
+- Covers come from the community repositories `sunorr007/Nintendo_-_Nintendo_Entertainment_System` (NES) and `sunorr007/FBNeo-extras` (arcade).
+- Search supports English titles, Chinese titles, English acronyms (SMB), Chinese pinyin initials (hdl), and ROM codes (kof97).
+- Cheat data comes from the built-in FamilyGM cheat library; NES entries use Game Genie codes.
+- The official APK shares its package name and signing key with store builds, so it can install over them. There is no in-app updater.
+
+## Contact
+
+- Email: support@fenghongtech.cn
+- Privacy: https://privacy.fenghongtech.cn/familygm/
+- Operator: 北京烽鸿科技有限责任公司 (Beijing Fenghong Technology Co., Ltd.)
+- Not affiliated with Nintendo, SNK, Capcom, or other rights holders.
