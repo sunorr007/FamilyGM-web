@@ -1,0 +1,178 @@
+# The catalog is public game information. AI crawlers are welcome.
+# Cloudflare prepends its managed Content Signals block at the edge; these
+# explicit groups keep the same paths open (an equal-length Allow wins under
+# RFC 9309), and the Content-Signal below states the site's intent.
+User-agent: *
+Content-Signal: search=yes,ai-input=yes,ai-train=yes,use=full
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: omgili
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: MistralAI-Training
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: AwarioSmartBot
+Allow: /
+
+User-agent: AwarioRssBot
+Allow: /
+
+User-agent: QualifiedBot
+Allow: /
+
+User-agent: Cotoyogi
+Allow: /
+
+User-agent: ICC-Crawler
+Allow: /
+
+User-agent: atlassian-bot
+Allow: /
+
+User-agent: FishBot
+Allow: /
+
+User-agent: BorderxBot
+Allow: /
+
+User-agent: NavuBot
+Allow: /
+
+User-agent: SemrushBot-SWA
+Allow: /
+
+User-agent: WARDBot
+Allow: /
+
+User-agent: magpie-crawler
+Allow: /
+
+User-agent: KimiBot
+Allow: /
+
+User-agent: CitibotSiteCrawler
+Allow: /
+
+# 国内 AI 引擎（2026-12 核对）：豆包、Kimi、DeepSeek、文心/小艺、通义、混元、智谱、盘古
+User-agent: DoubaoBot
+Allow: /
+
+User-agent: TikTokSpider
+Allow: /
+
+User-agent: KimiBot
+Allow: /
+
+User-agent: Kimi-SearchBot
+Allow: /
+
+User-agent: Kimi-User
+Allow: /
+
+User-agent: Kimi-Agent
+Allow: /
+
+User-agent: MoonshotBot
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: ERNIEBot
+Allow: /
+
+User-agent: YiyanBot
+Allow: /
+
+User-agent: Baiduspider-render
+Allow: /
+
+User-agent: QwenBot
+Allow: /
+
+User-agent: TongyiBot
+Allow: /
+
+User-agent: Hunyuan
+Allow: /
+
+User-agent: ChatGLM-Spider
+Allow: /
+
+User-agent: PanguBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ChatGPT Agent
+Allow: /
+
+User-agent: GrokBot
+Allow: /
+
+Sitemap: https://familygm.fenghongtech.cn/sitemap.xml
